@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/coviewing/__init__.py
+src/coviewing/__main__.py
+src/coviewing/calibration_control.py
+src/coviewing/emonet_runner.py
+src/coviewing/expression_window.py
+src/coviewing/happy_detector.py
+src/coviewing/viewer_control.py
+src/coviewing.egg-info/PKG-INFO
+src/coviewing.egg-info/SOURCES.txt
+src/coviewing.egg-info/dependency_links.txt
+src/coviewing.egg-info/top_level.txt

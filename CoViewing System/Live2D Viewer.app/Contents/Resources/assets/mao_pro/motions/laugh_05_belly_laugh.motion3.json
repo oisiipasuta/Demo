@@ -1,0 +1,61 @@
+{
+	"Version": 3,
+	"Meta": {
+		"Duration": 4.8, "Fps": 30.0, "FadeInTime": 0.2, "FadeOutTime": 0.35,
+		"Loop": true, "AreBeziersRestricted": true,
+		"CurveCount": 25, "TotalSegmentCount": 144, "TotalPointCount": 169,
+		"UserDataCount": 0, "TotalUserDataSize": 0
+	},
+	"Curves": [
+		{ "Target": "Parameter", "Id": "ParamAngleX", "Segments": [0,0, 0,0.6,4, 0,1.2,-3, 0,1.8,5, 0,2.4,-4, 0,3,3, 0,3.6,-5, 0,4.2,3, 0,4.8,0
+] },
+		{ "Target": "Parameter", "Id": "ParamAngleY", "Segments": [0,-10, 0,0.6,-15, 0,1.2,-7, 0,1.8,-16, 0,2.4,-8, 0,3,-14, 0,3.6,-6, 0,4.2,-13, 0,4.8,-10
+] },
+		{ "Target": "Parameter", "Id": "ParamAngleZ", "Segments": [0,0, 0,0.6,6, 0,1.2,-5, 0,1.8,7, 0,2.4,-6, 0,3,5, 0,3.6,-7, 0,4.2,4, 0,4.8,0
+] },
+		{ "Target": "Parameter", "Id": "ParamBodyAngleX", "Segments": [0,0, 0,0.6,-4, 0,1.2,3, 0,1.8,-5, 0,2.4,4, 0,3,-3, 0,3.6,5, 0,4.2,-3, 0,4.8,0
+] },
+		{ "Target": "Parameter", "Id": "ParamBodyAngleY", "Segments": [0,-7, 0,0.6,-12, 0,1.2,-3, 0,1.8,-13, 0,2.4,-4, 0,3,-11, 0,3.6,-2, 0,4.2,-10, 0,4.8,-7
+] },
+		{ "Target": "Parameter", "Id": "ParamBodyAngleZ", "Segments": [0,0, 0,0.6,4, 0,1.2,-3, 0,1.8,5, 0,2.4,-4, 0,3,3, 0,3.6,-5, 0,4.2,2, 0,4.8,0
+] },
+		{ "Target": "Parameter", "Id": "ParamAllX", "Segments": [0,0, 0,0.6,0.35, 0,1.2,-0.25, 0,1.8,0.4, 0,2.4,-0.35, 0,3,0.25, 0,3.6,-0.4, 0,4.2,0.2, 0,4.8,0
+] },
+		{ "Target": "Parameter", "Id": "ParamAllY", "Segments": [0,0, 0,0.6,-0.4, 0,1.2,0.25, 0,1.8,-0.45, 0,2.4,0.3, 0,3,-0.35, 0,3.6,0.4, 0,4.2,-0.2, 0,4.8,0
+] },
+		{ "Target": "Parameter", "Id": "ParamAllRotate", "Segments": [0,0, 0,0.6,0.8, 0,1.2,-0.6, 0,1.8,0.9, 0,2.4,-0.8, 0,3,0.6, 0,3.6,-0.9, 0,4.2,0.5, 0,4.8,0
+] },
+		{ "Target": "Parameter", "Id": "ParamLeftShoulderUp", "Segments": [0,2, 0,0.6,9, 0,1.2,-3, 0,1.8,10, 0,2.4,-2, 0,3,8, 0,3.6,-4, 0,4.2,6, 0,4.8,2
+] },
+		{ "Target": "Parameter", "Id": "ParamRightShoulderUp", "Segments": [0,2, 0,0.6,7, 0,1.2,-4, 0,1.8,9, 0,2.4,-3, 0,3,7, 0,3.6,-5, 0,4.2,5, 0,4.8,2
+] },
+		{ "Target": "Parameter", "Id": "ParamEyeLOpen", "Segments": [0,0.15, 0,0.6,0, 0,1.2,0.2, 0,1.8,0, 0,2.4,0.15, 0,3,0, 0,3.6,0.25, 0,4.2,0.1, 0,4.8,0.15
+] },
+		{ "Target": "Parameter", "Id": "ParamEyeROpen", "Segments": [0,0.15, 0,0.6,0, 0,1.2,0.2, 0,1.8,0, 0,2.4,0.15, 0,3,0, 0,3.6,0.25, 0,4.2,0.1, 0,4.8,0.15
+] },
+		{ "Target": "Parameter", "Id": "ParamEyeLSmile", "Segments": [0,1, 0,0.6,1, 0,1.2,1, 0,1.8,1, 0,2.4,1, 0,3,1, 0,3.6,1, 0,4.2,1, 0,4.8,1
+] },
+		{ "Target": "Parameter", "Id": "ParamEyeRSmile", "Segments": [0,1, 0,0.6,1, 0,1.2,1, 0,1.8,1, 0,2.4,1, 0,3,1, 0,3.6,1, 0,4.2,1, 0,4.8,1
+] },
+		{ "Target": "Parameter", "Id": "ParamMouthUp", "Segments": [0,1, 0,0.6,1, 0,1.2,1, 0,1.8,1, 0,2.4,1, 0,3,1, 0,3.6,1, 0,4.2,1, 0,4.8,1
+] },
+		{ "Target": "Parameter", "Id": "ParamA", "Segments": [0,0.65, 0,0.6,1, 0,1.2,0.25, 0,1.8,1, 0,2.4,0.3, 0,3,0.9, 0,3.6,0.2, 0,4.2,0.8, 0,4.8,0.65
+] },
+		{ "Target": "Parameter", "Id": "ParamArmLA01", "Segments": [0,11, 0,4.8,11
+] },
+		{ "Target": "Parameter", "Id": "ParamArmLA02", "Segments": [0,-19, 0,4.8,-19
+] },
+		{ "Target": "Parameter", "Id": "ParamArmLA03", "Segments": [0,-18, 0,4.8,-18
+] },
+		{ "Target": "Parameter", "Id": "ParamHandLA", "Segments": [0,-10, 0,4.8,-10
+] },
+		{ "Target": "Parameter", "Id": "ParamArmRA01", "Segments": [0,11, 0,4.8,11
+] },
+		{ "Target": "Parameter", "Id": "ParamArmRA02", "Segments": [0,-19, 0,4.8,-19
+] },
+		{ "Target": "Parameter", "Id": "ParamArmRA03", "Segments": [0,-18, 0,4.8,-18
+] },
+		{ "Target": "Parameter", "Id": "ParamHandRA", "Segments": [0,-10, 0,4.8,-10
+] }
+	]
+}
